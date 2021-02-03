@@ -1,3 +1,3 @@
-Welcome to the Verkefni wiki!  
+Velkkomin/n í Verkefna wiki-ið!  
 
 Hér er kassi utan um Arduino 
